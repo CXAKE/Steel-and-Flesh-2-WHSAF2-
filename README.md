@@ -2,12 +2,20 @@
 
 这是一个第三方的《钢铁之躯2》客户端，由 **CXAKE** 制作。
 
-- 游戏版本：2.3.0
+- 游戏版本：**2.3.0**
+- 客户端版本：v2.23.0-tp.0.10.x
 - 包名：`WHSAF2.game`
 - 适用平台：Android（arm64-v8a）
 
 ## 下载
 
-**[点这里下载](https://github.com/CXAKE/Steel-and-Flesh-2-WHSAF2-/releases/latest)**
+**[点这里下载最新版本](https://github.com/CXAKE/Steel-and-Flesh-2-WHSAF2-/releases/latest)**
 
 > 点击上方链接会跳转到本仓库的 Release 页面，选择最新版本下载即可。
+
+## 说明
+
+- 客户端内的管理功能需要房间成员共同配合才能完整生效。
+- 封禁期间无法进入游戏，解除封禁后恢复正常。
+
+> 本项目为第三方客户端，与游戏原作者无关。
