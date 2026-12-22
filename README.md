@@ -8,6 +8,6 @@
 
 ## 下载
 
-**[点这里下载](../../releases/latest)**
+**[点这里下载](https://github.com/CXAKE/Steel-and-Flesh-2-WHSAF2-/releases/latest)**
 
 > 点击上方链接会跳转到本仓库的 Release 页面，选择最新版本下载即可。
